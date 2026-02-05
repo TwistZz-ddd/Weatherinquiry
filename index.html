@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>天气查询</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1><i class="fas fa-cloud-sun"></i> 天气查询</h1>
+
+    <div class="search-box">
+      <input type="text" id="city" placeholder="输入城市 (如: 上海, Beijing)" autocomplete="off">
+      <button id="search"><i class="fas fa-search"></i></button>
+    </div>
+
+    <div class="weather-card" id="weatherCard">
+      <div class="card-header">
+        <h2 id="cityName"></h2>
+        <img id="weatherIcon" src="" alt="天气图标">
+      </div>
+      
+      <div class="card-body">
+        <p id="temp"></p>
+        <p id="desc"></p>
+      </div>
+      
+      <div class="card-footer">
+        <div class="info-item">
+          <i class="fas fa-tint"></i>
+          <span id="humidity"></span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-wind"></i>
+          <span id="wind"></span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="loading" id="loading">查询中...</div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
